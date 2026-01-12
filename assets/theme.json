@@ -1,0 +1,14 @@
+{
+  "bg": "#111317",
+  "fg": "#e6e6e6",
+  "muted": "#a9b0b8",
+  "accent": "#3a86ff",
+  "accent2": "#00c2a8",
+  "error": "#ff5c8a",
+  "panel": "#1a1d22",
+  "border": "#2b2f36",
+  "btn_bg": "#22262c",
+  "entry_bg": "#1b1f26",
+  "text_bg": "#121417",
+  "text_sel": "#2a2e36"
+}
